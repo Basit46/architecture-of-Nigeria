@@ -1,0 +1,254 @@
+.hero {
+  height: calc(900 * var(--u));
+}
+
+.title {
+  position: absolute;
+  top: calc(80 * var(--u));
+  inset-inline: 0;
+  font-size: calc(200 * var(--u));
+  line-height: 0.84;
+  text-align: center;
+}
+
+.mosque {
+  position: absolute;
+  top: calc(400 * var(--u));
+  left: 0;
+}
+
+.heroNotes {
+  position: absolute;
+  z-index: 3;
+  top: calc(600 * var(--u));
+  inset-inline: var(--gutter);
+  display: flex;
+  justify-content: space-between;
+  font-size: 19px;
+  line-height: 1.35;
+}
+
+.heroNotes > * {
+  width: calc(260 * var(--u));
+  min-width: 220px;
+}
+
+.heroNotes > :last-child {
+  text-align: right;
+}
+
+.tall {
+  min-height: calc(900 * var(--u));
+}
+
+.waterPlace {
+  margin: 44px 0 26px;
+  font-size: 21px;
+}
+
+.sceneTitle {
+  position: absolute;
+  left: var(--gutter);
+  white-space: nowrap;
+}
+
+.sceneText {
+  position: absolute;
+  z-index: 3;
+}
+
+.sceneImage {
+  position: absolute;
+}
+
+.scenePhoto {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+}
+
+.corner {
+  height: calc(900 * var(--u));
+}
+
+.corner .sceneTitle {
+  top: calc(60 * var(--u));
+  font-size: calc(220 * var(--u));
+}
+
+.corner .scenePhoto {
+  width: 56%;
+}
+
+.corner .sceneText {
+  top: calc(320 * var(--u));
+  left: var(--gutter);
+  width: 280px;
+}
+
+.cornerRemark {
+  margin-bottom: 14px;
+  font-size: 20px;
+  line-height: 1.3;
+}
+
+.residency {
+  height: calc(900 * var(--u));
+}
+
+.residency .sceneTitle {
+  top: calc(50 * var(--u));
+  font-size: calc(170 * var(--u));
+}
+
+.residencyPhoto {
+  position: absolute;
+  right: calc(400 * var(--u));
+  bottom: 0;
+  left: 0;
+  height: calc(520 * var(--u));
+}
+
+.residency .sceneText {
+  right: var(--gutter);
+  bottom: 40px;
+  width: calc(400 * var(--u) - 80px);
+}
+
+.hill {
+  height: calc(900 * var(--u));
+}
+
+.hill .sceneTitle {
+  top: calc(60 * var(--u));
+  font-size: calc(190 * var(--u));
+}
+
+.hill .sceneImage {
+  bottom: -6%;
+  left: 0;
+}
+
+.hill .sceneText {
+  top: calc(270 * var(--u));
+  left: var(--gutter);
+  width: 310px;
+}
+
+.cathedral {
+  height: calc(900 * var(--u));
+}
+
+.cathedral .sceneTitle {
+  top: calc(64 * var(--u));
+  font-size: calc(172 * var(--u));
+  line-height: 0.84;
+}
+
+.cathedral .scenePhoto {
+  width: 52%;
+}
+
+.cathedral .sceneText {
+  bottom: 40px;
+  left: var(--gutter);
+  width: 310px;
+}
+
+@media (max-width: 900px) {
+  .hero {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    padding-top: 150px;
+  }
+
+  .title,
+  .mosque,
+  .heroNotes {
+    position: relative;
+    inset: auto;
+  }
+
+  .title {
+    font-size: 25vw;
+  }
+
+  .mosque {
+    left: -25%;
+    width: 150%;
+    margin-top: -8vw;
+  }
+
+  .heroNotes {
+    display: grid;
+    gap: 6px;
+    padding: 20px var(--gutter) 26px;
+  }
+
+  .heroNotes > div {
+    order: 1;
+  }
+
+  .heroNotes > div > p {
+    display: none;
+  }
+
+  .heroNotes > * {
+    width: auto;
+  }
+
+  .heroNotes > :last-child {
+    text-align: left;
+  }
+
+  .tall {
+    min-height: 110vw;
+  }
+
+  .scene {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    padding-top: 28px;
+  }
+
+  .scene .sceneTitle,
+  .scene .sceneText,
+  .scene .sceneImage {
+    position: static;
+    width: auto;
+    height: auto;
+  }
+
+  .scene .sceneTitle {
+    padding: 0 var(--gutter) 24px;
+    font-size: 20vw;
+    white-space: normal;
+  }
+
+  .scene .sceneText {
+    padding: 0 var(--gutter) 24px;
+  }
+
+  .scene .sceneImage {
+    order: 1;
+    width: 100%;
+  }
+
+  .scene .scenePhoto {
+    position: relative;
+    inset: auto;
+    order: 1;
+    width: 100%;
+    height: 110vw;
+  }
+
+  .residencyPhoto {
+    position: relative;
+    inset: auto;
+    order: 1;
+    height: 77vw;
+  }
+}

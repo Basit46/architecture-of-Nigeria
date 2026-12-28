@@ -1,0 +1,53 @@
+@layer components {
+  .link {
+    display: block;
+    padding: 44px var(--gutter) 72px;
+    overflow: clip;
+  }
+
+  .link:hover {
+    text-decoration: none;
+  }
+
+  .link:focus-visible {
+    outline-offset: -8px;
+  }
+
+  .eyebrow {
+    font-size: 20px;
+  }
+
+  .title {
+    display: block;
+    margin-top: 24px;
+    font-size: calc(212 * var(--u));
+    line-height: 0.9;
+    text-wrap: balance;
+  }
+
+  .title {
+    transition: translate 700ms var(--ease-out);
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .link:hover .title {
+      translate: calc(28 * var(--u)) 0;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .title {
+      transition: none;
+    }
+  }
+
+  @media (max-width: 900px) {
+    .link {
+      padding-block: 28px 40px;
+    }
+
+    .title {
+      font-size: 12vw;
+    }
+  }
+}

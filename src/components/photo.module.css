@@ -1,0 +1,18 @@
+@layer components {
+  .photo {
+    object-fit: cover;
+  }
+
+  .panel {
+    position: relative;
+    min-height: calc(900 * var(--u));
+    overflow: hidden;
+  }
+
+  @media (max-width: 900px) {
+    .panel {
+      order: -1;
+      min-height: 110vw;
+    }
+  }
+}

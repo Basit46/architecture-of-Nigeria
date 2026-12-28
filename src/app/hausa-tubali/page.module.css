@@ -1,0 +1,107 @@
+.hero {
+  height: calc(900 * var(--u));
+}
+
+.title {
+  position: absolute;
+  top: calc(80 * var(--u));
+  inset-inline: 0;
+  font-size: calc(294 * var(--u));
+  text-align: center;
+}
+
+.house {
+  position: absolute;
+  top: calc(330 * var(--u));
+  left: 0;
+}
+
+.heroText {
+  position: absolute;
+  z-index: 3;
+  top: calc(420 * var(--u));
+  left: var(--gutter);
+  width: 250px;
+}
+
+.essay {
+  min-height: calc(900 * var(--u));
+}
+
+.essayTitle {
+  font-size: calc(124 * var(--u));
+}
+
+.examples {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.example {
+  display: grid;
+  grid-template-rows: auto 1fr;
+}
+
+.door,
+.minaret {
+  position: relative;
+  min-height: calc(620 * var(--u));
+}
+
+.door img {
+  object-fit: cover;
+  object-position: 100% 60%;
+}
+
+@media (max-width: 900px) {
+  .factsPanel {
+    display: none;
+  }
+
+  .essay p + p {
+    display: none;
+  }
+
+  .hero {
+    height: auto;
+    padding-top: 160px;
+  }
+
+  .title,
+  .house,
+  .heroText {
+    position: relative;
+    inset: auto;
+  }
+
+  .title {
+    font-size: 29vw;
+  }
+
+  .house {
+    width: 130%;
+    margin-top: 5vw;
+  }
+
+  .heroText {
+    width: auto;
+    padding: 16px var(--gutter) 20px;
+  }
+
+  .essay {
+    min-height: 0;
+  }
+
+  .essayTitle {
+    font-size: 15vw;
+  }
+
+  .examples {
+    grid-template-columns: 1fr;
+  }
+
+  .door,
+  .minaret {
+    min-height: 110vw;
+  }
+}

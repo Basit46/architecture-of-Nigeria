@@ -1,0 +1,120 @@
+.hero {
+  height: calc(900 * var(--u));
+}
+
+.heroPhoto {
+  position: absolute;
+  top: max(104px, calc(110 * var(--u)));
+  right: 0;
+  bottom: 0;
+  width: 58%;
+}
+
+.title {
+  position: absolute;
+  bottom: calc(10 * var(--u));
+  left: calc(24 * var(--u));
+  font-size: calc(390 * var(--u));
+  line-height: 0.8;
+  letter-spacing: -0.05em;
+}
+
+.heroText {
+  position: absolute;
+  z-index: 3;
+  top: calc(150 * var(--u));
+  left: var(--gutter);
+  width: max(300px, calc(380 * var(--u)));
+}
+
+.full {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  height: calc(900 * var(--u));
+  overflow: hidden;
+}
+
+.fullRight {
+  justify-content: flex-end;
+}
+
+.fullText {
+  position: relative;
+  max-width: 520px;
+  padding: 28px 40px 22px;
+}
+
+.fullText > * + * {
+  margin-top: 22px;
+}
+
+.sea {
+  min-height: calc(900 * var(--u));
+}
+
+.seaTitle {
+  font-size: calc(150 * var(--u));
+  line-height: 0.86;
+}
+
+.seaCopy {
+  max-width: 40ch;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 900px) {
+  .hero {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    padding-top: 150px;
+  }
+
+  .title,
+  .heroText,
+  .heroPhoto {
+    position: relative;
+    inset: auto;
+  }
+
+  .title {
+    order: -1;
+    padding: 0 var(--gutter);
+    font-size: 33vw;
+  }
+
+  .heroText {
+    width: auto;
+    padding: 24px var(--gutter);
+  }
+
+  .heroPhoto {
+    width: 100%;
+    height: 90vw;
+  }
+
+  .full {
+    flex-direction: column;
+    height: auto;
+    padding-top: 118vw;
+  }
+
+  .fullText {
+    width: 100%;
+    max-width: none;
+    padding: 16px var(--gutter) 18px;
+  }
+
+  .fullText > * + * {
+    margin-top: 10px;
+  }
+
+  .sea {
+    min-height: 0;
+  }
+
+  .seaTitle {
+    font-size: 17vw;
+  }
+}

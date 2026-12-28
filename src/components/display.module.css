@@ -1,0 +1,34 @@
+@layer components {
+  .display {
+    position: relative;
+    z-index: 4;
+    font-family: var(--font-display);
+    font-weight: 500;
+    font-variation-settings: "SOFT" 100, "WONK" 0;
+    line-height: 0.86;
+    letter-spacing: -0.03em;
+  }
+
+  .word,
+  .wordInner {
+    display: inline-block;
+  }
+
+  .large {
+    font-size: calc(150 * var(--u));
+  }
+
+  .medium {
+    font-size: calc(76 * var(--u));
+  }
+
+  @media (max-width: 900px) {
+    .large {
+      font-size: 17vw;
+    }
+
+    .medium {
+      font-size: 13vw;
+    }
+  }
+}

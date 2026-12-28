@@ -1,0 +1,181 @@
+.hero {
+  height: calc(900 * var(--u));
+}
+
+.title {
+  position: absolute;
+  top: calc(70 * var(--u));
+  inset-inline: 0;
+  font-size: calc(240 * var(--u));
+  text-align: center;
+}
+
+.theatre {
+  position: absolute;
+  top: calc(308 * var(--u));
+  left: 0;
+}
+
+.heroText {
+  position: absolute;
+  z-index: 3;
+  right: var(--gutter);
+  bottom: 28px;
+  display: grid;
+  justify-items: end;
+  padding: 12px 16px;
+  background: var(--ground);
+  text-align: right;
+}
+
+.library {
+  min-height: calc(900 * var(--u));
+}
+
+.campusTitle {
+  padding: 56px var(--gutter);
+  font-size: calc(202 * var(--u));
+}
+
+.campusRow {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+}
+
+.campusRowReversed {
+  grid-template-columns: 1fr 1.6fr;
+}
+
+.campusPhoto {
+  min-height: calc(640 * var(--u));
+}
+
+.cocoa {
+  display: grid;
+  grid-template-columns: calc(560 * var(--u)) 1fr;
+}
+
+.cocoaPhoto {
+  min-height: calc(900 * var(--u));
+}
+
+.cocoaTitle {
+  font-size: calc(216 * var(--u));
+}
+
+.cocoaText {
+  max-width: 560px;
+}
+
+.mosque {
+  height: calc(900 * var(--u));
+}
+
+.mosqueTitle {
+  position: absolute;
+  top: calc(64 * var(--u));
+  left: var(--gutter);
+  font-size: calc(180 * var(--u));
+}
+
+.mosqueImage {
+  position: absolute;
+  right: 0;
+  bottom: -7%;
+  width: auto;
+  height: 92%;
+}
+
+.mosqueText {
+  position: absolute;
+  bottom: 40px;
+  left: var(--gutter);
+  width: 330px;
+}
+
+@media (max-width: 900px) {
+  .hero {
+    height: auto;
+    padding-top: 170px;
+  }
+
+  .title,
+  .theatre,
+  .heroText {
+    position: relative;
+    inset: auto;
+  }
+
+  .title {
+    font-size: 15vw;
+  }
+
+  .theatre {
+    left: -25%;
+    width: 150%;
+    margin-top: -4vw;
+  }
+
+  .heroText {
+    justify-items: start;
+    padding: 16px var(--gutter) 20px;
+    text-align: left;
+  }
+
+  .campusTitle {
+    padding-block: 28px 32px;
+    font-size: 16.5vw;
+  }
+
+  .campusRow,
+  .campusRowReversed,
+  .cocoa {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .library,
+  .campusPhoto {
+    min-height: 90vw;
+  }
+
+  .campusRowReversed .campusPhoto {
+    order: -1;
+  }
+
+  .cocoaPhoto {
+    min-height: 140vw;
+  }
+
+  .cocoaTitle {
+    font-size: 21vw;
+  }
+
+  .mosque {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    padding-top: 28px;
+  }
+
+  .mosqueTitle,
+  .mosqueText,
+  .mosqueImage {
+    position: static;
+    width: auto;
+    height: auto;
+  }
+
+  .mosqueTitle,
+  .mosqueText {
+    padding: 0 var(--gutter) 24px;
+  }
+
+  .mosqueTitle {
+    font-size: 21vw;
+  }
+
+  .mosqueImage {
+    order: 1;
+    width: 100%;
+  }
+}

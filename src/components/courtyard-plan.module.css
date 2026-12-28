@@ -1,0 +1,23 @@
+@layer components {
+  .plan {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  .wall {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+  }
+
+  .doorway {
+    fill: var(--ground);
+  }
+
+  .label {
+    fill: currentColor;
+    font: 17px var(--font-text);
+    text-anchor: middle;
+  }
+}

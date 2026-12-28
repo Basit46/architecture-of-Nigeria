@@ -1,0 +1,250 @@
+.hero {
+  height: calc(900 * var(--u));
+}
+
+.title {
+  position: absolute;
+  top: calc(96 * var(--u));
+  left: calc(28 * var(--u));
+  font-size: calc(214 * var(--u));
+  line-height: 0.8;
+  white-space: nowrap;
+}
+
+.palace {
+  position: absolute;
+  top: calc(409 * var(--u));
+  left: 0;
+  width: 100%;
+}
+
+.intro {
+  position: absolute;
+  z-index: 3;
+  top: calc(282 * var(--u));
+  left: var(--gutter);
+  width: calc(640 * var(--u));
+  min-width: 220px;
+}
+
+.intro p {
+  margin-bottom: 6px;
+}
+
+.door {
+  position: relative;
+  min-height: calc(900 * var(--u));
+}
+
+.door img {
+  object-fit: cover;
+  object-position: 30% 60%;
+}
+
+.year {
+  height: calc(900 * var(--u));
+}
+
+.yearTitle {
+  position: absolute;
+  top: calc(20 * var(--u));
+  inset-inline: 0;
+  padding-left: 15%;
+  color: var(--figure);
+  font-size: calc(500 * var(--u));
+  line-height: 0.8;
+  letter-spacing: -0.04em;
+  text-align: center;
+}
+
+.reliefHouse {
+  position: absolute;
+  top: calc(-9 * var(--u));
+  left: 0;
+  width: max(100%, calc(1500 * var(--u)));
+  max-width: none;
+}
+
+.yearText {
+  position: absolute;
+  z-index: 3;
+  top: 40px;
+  left: var(--gutter);
+  width: calc(250 * var(--u));
+  min-width: 190px;
+}
+
+.yearText p {
+  margin-bottom: 8px;
+  font-size: 20px;
+  line-height: 1.35;
+}
+
+.palaces {
+  display: grid;
+  grid-template-columns: 1.9fr 1fr;
+}
+
+.mbari {
+  height: calc(900 * var(--u));
+}
+
+.mbariTitle {
+  position: absolute;
+  z-index: 4;
+  top: calc(60 * var(--u));
+  left: var(--gutter);
+  font-size: calc(160 * var(--u));
+  white-space: nowrap;
+}
+
+.mbariPhoto {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: calc(400 * var(--u));
+  height: calc(520 * var(--u));
+}
+
+.mbariText {
+  position: absolute;
+  bottom: 40px;
+  left: var(--gutter);
+  width: calc(400 * var(--u) - 100px);
+}
+
+.mbariText p {
+  margin-bottom: 24px;
+  font-size: 20px;
+}
+
+.grove {
+  position: relative;
+  min-height: calc(900 * var(--u));
+  display: flex;
+  align-items: flex-end;
+}
+
+.groveDetails {
+  position: relative;
+  width: max(520px, calc(660 * var(--u)));
+}
+
+.altar {
+  color: var(--sun);
+}
+
+@media (max-width: 900px) {
+  .hero {
+    height: auto;
+    padding-top: 150px;
+    overflow: clip;
+  }
+
+  .title {
+    position: static;
+    padding-inline: 14px;
+    font-size: 11.6vw;
+  }
+
+  .palace {
+    position: relative;
+    top: auto;
+    width: 170vw;
+    max-width: none;
+    margin-top: 28px;
+    margin-left: -35vw;
+  }
+
+  .intro {
+    position: static;
+    width: auto;
+    padding: 18px var(--gutter) 24px;
+  }
+
+  .intro p:first-child {
+    display: none;
+  }
+
+  .door {
+    min-height: 110vw;
+  }
+
+  .year {
+    height: auto;
+    padding-top: 46vw;
+  }
+
+  .yearTitle {
+    padding-left: 0;
+    font-size: 46vw;
+  }
+
+  .reliefHouse,
+  .yearText {
+    position: relative;
+    inset: auto;
+  }
+
+  .reliefHouse {
+    width: 100%;
+  }
+
+  .yearText {
+    width: auto;
+    padding: 20px;
+  }
+
+  .palaces {
+    grid-template-columns: 1fr;
+  }
+
+  .mbari {
+    height: auto;
+    padding-top: 32px;
+  }
+
+  .mbariTitle,
+  .mbariText {
+    position: static;
+    width: auto;
+    padding: 0 var(--gutter) 24px;
+  }
+
+  .mbariTitle {
+    font-size: 16vw;
+    white-space: normal;
+  }
+
+  .mbariPhoto {
+    position: relative;
+    inset: auto;
+    height: 80vw;
+    margin-bottom: 24px;
+  }
+
+  .grove {
+    display: block;
+  }
+
+  .grove > img {
+    position: relative !important;
+    height: 80vw !important;
+  }
+
+  .groveDetails {
+    width: auto;
+  }
+
+  .thatchPhoto {
+    order: 1;
+  }
+
+  .courtDetails {
+    order: 0;
+  }
+
+  .thatchPhoto + .courtDetails + * {
+    order: 2;
+  }
+}

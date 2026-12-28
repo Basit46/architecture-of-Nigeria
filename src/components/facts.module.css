@@ -1,0 +1,19 @@
+@layer components {
+  .facts {
+    font-size: 17px;
+  }
+
+  .row {
+    display: grid;
+    grid-template-columns: 130px 1fr;
+    gap: 16px;
+    padding: max(7px, calc(11 * var(--u))) 0;
+    border-top: 1px solid;
+  }
+
+  @media (max-width: 900px) {
+    .facts {
+      display: none;
+    }
+  }
+}
