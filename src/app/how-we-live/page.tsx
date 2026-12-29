@@ -71,17 +71,17 @@ function LagosView({ place: id, tone }: (typeof LAGOS_VIEWS)[number]) {
 export default function HomesPage() {
   return (
     <main>
-      <section id="kano-old-city" data-tone="rose" className={`${layout.stage} ${styles.hero}`}>
+      <section id="banana-island" data-tone="rose" className={`${layout.stage} ${styles.hero}`}>
         <SiteHeader section="how-we-live" />
         <Display as="h1" className={styles.title}>
           How we live
         </Display>
         <div className={styles.heroPhoto}>
-          <Photo place="kano-old-city" preload position="50% 45%" sizes="100vw" />
+          <Photo place="banana-island" preload position="50% 60%" sizes="100vw" />
         </div>
         <div className={styles.heroText}>
-          <p>Old city, Kano, 2022.</p>
-          <Credit place="kano-old-city" />
+          <p>Banana Island, Lagos.</p>
+          <Credit place="banana-island" />
         </div>
       </section>
 

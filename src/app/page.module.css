@@ -118,7 +118,15 @@
   text-align: right;
 }
 
+.next {
+  display: none;
+}
+
 @media (max-width: 900px) {
+  .next {
+    display: block;
+  }
+
   .hero {
     height: calc(190px + 164vw);
   }

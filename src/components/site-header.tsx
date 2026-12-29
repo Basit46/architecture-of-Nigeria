@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ROOMS, type RoomSlug } from "@/data/rooms";
+import { SiteMenu } from "./site-menu";
 import styles from "./site-header.module.css";
 
 type Section = RoomSlug | "home";
@@ -26,6 +27,7 @@ export function SiteHeader({ section }: { section?: Section }) {
           </Link>
         ))}
       </nav>
+      <SiteMenu section={section} />
     </header>
   );
 }

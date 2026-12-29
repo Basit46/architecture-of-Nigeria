@@ -1,0 +1,160 @@
+@layer components {
+  .trigger,
+  .close {
+    position: relative;
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    margin-right: -10px;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: inherit;
+    cursor: pointer;
+    transition: scale 160ms var(--ease-out);
+  }
+
+  .trigger:active,
+  .close:active {
+    scale: 0.94;
+  }
+
+  .trigger {
+    display: none;
+  }
+
+  .bars,
+  .bars::before,
+  .cross::before,
+  .cross::after {
+    display: block;
+    width: 26px;
+    height: 2px;
+    background: currentColor;
+  }
+
+  .bars {
+    position: relative;
+    background: none;
+  }
+
+  .bars::before,
+  .bars::after {
+    content: "";
+    position: absolute;
+    left: 0;
+  }
+
+  .bars::before {
+    top: -4px;
+  }
+
+  .bars::after {
+    top: 4px;
+    width: 18px;
+    height: 2px;
+    background: currentColor;
+  }
+
+  .cross {
+    position: relative;
+    width: 26px;
+    height: 26px;
+  }
+
+  .cross::before,
+  .cross::after {
+    content: "";
+    position: absolute;
+    top: 12px;
+    left: 0;
+    rotate: 45deg;
+  }
+
+  .cross::after {
+    rotate: -45deg;
+  }
+
+  .menu {
+    position: fixed;
+    z-index: 50;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    height: 100svh;
+  }
+
+  .top {
+    display: flex;
+    flex: none;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px var(--gutter);
+    background: var(--ground);
+    color: var(--figure);
+  }
+
+  .home {
+    padding-block: 10px 6px;
+    font: 22px / 1 var(--font-display);
+  }
+
+  .home:hover {
+    text-decoration: none;
+  }
+
+  .rooms {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+  }
+
+  .band {
+    display: flex;
+    flex: 1;
+    background: var(--ground);
+    color: var(--figure);
+  }
+
+  .room {
+    display: flex;
+    flex: 1;
+    align-items: flex-end;
+    padding: 0 var(--gutter) 14px;
+    overflow: hidden;
+  }
+
+  .room:hover {
+    text-decoration: none;
+  }
+
+  .roomTitle {
+    display: block;
+    font: 500 clamp(34px, 11vw, 64px) / 0.95 var(--font-display);
+    letter-spacing: -0.03em;
+  }
+
+  .room[aria-current] .roomTitle::after {
+    content: "";
+    display: inline-block;
+    width: 9px;
+    height: 9px;
+    margin-left: 14px;
+    border-radius: 50%;
+    background: currentColor;
+    vertical-align: 0.2em;
+  }
+
+  @media (max-width: 900px) {
+    .trigger {
+      display: grid;
+    }
+  }
+
+  @media (min-width: 901px) {
+    .menu {
+      display: none;
+    }
+  }
+}

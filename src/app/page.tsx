@@ -1,4 +1,4 @@
-import Link from "next/link";
+import { BannerLink } from "@/components/banner-link";
 import { Credit } from "@/components/credit";
 import { Cutout } from "@/components/cutout";
 import { Display } from "@/components/display";
@@ -23,7 +23,10 @@ export default function HomePage() {
 
       <Street />
 
-      <section data-tone="clay" className={`${layout.stage} ${styles.together}`}>
+      <section
+        data-tone="clay"
+        className={`${layout.stage} ${styles.together}`}
+      >
         <Display className={styles.togetherTitle}>
           Palace and
           <br />
@@ -42,12 +45,16 @@ export default function HomePage() {
           <Photo place="abeokuta-rooftops" />
         </div>
         <div className={styles.courtyard}>
-          <Photo place="gidan-makama" position="38% 50%" sizes="(max-width: 900px) 100vw, 60vw" />
+          <Photo
+            place="gidan-makama"
+            position="38% 50%"
+            sizes="(max-width: 900px) 100vw, 60vw"
+          />
         </div>
         <div className={styles.togetherText}>
           <p>
-            The exhibition starts at the palace and follows the road out, to the storey house, the
-            flats and the estate.
+            The exhibition starts at the palace and follows the road out, to the
+            storey house, the flats and the estate.
           </p>
           <Credit place="ife-corner-house" />
           <Credit place="abeokuta-rooftops" />
@@ -64,19 +71,26 @@ export default function HomePage() {
           I face you.
         </Display>
         <p className={styles.explanation}>
-          Rooms on both sides of one corridor, each let on its own. It grew out of Lagos’s Brazilian
-          houses, whose central hall had replaced the courtyard.
+          Rooms on both sides of one corridor, each let on its own. It grew out
+          of Lagos’s Brazilian houses, whose central hall had replaced the
+          courtyard.
         </p>
         <div className={styles.pictured}>
-          <Link href="/how-we-live" className={layout.link}>
-            See how we live
-          </Link>
           <p>Pictured: flats in Enugu.</p>
           <Credit place="enugu-flats" />
         </div>
       </section>
 
       <PlaceIndex places={allPlaces} initialId="zazzau-palace" />
+
+      <div className={styles.next}>
+        <BannerLink
+          href="/earth-and-thatch"
+          eyebrow="First room"
+          title="Earth and thatch"
+          tone="crimson"
+        />
+      </div>
     </main>
   );
 }
