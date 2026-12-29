@@ -13,9 +13,9 @@
 
 .palace {
   position: absolute;
-  top: calc(409 * var(--u));
-  left: 0;
-  width: 100%;
+  right: calc(24 * var(--u));
+  bottom: 0;
+  width: calc(1100 * var(--u));
 }
 
 .intro {
@@ -149,11 +149,12 @@
 
   .palace {
     position: relative;
-    top: auto;
-    width: 170vw;
+    right: auto;
+    bottom: auto;
+    width: 108vw;
     max-width: none;
     margin-top: 28px;
-    margin-left: -35vw;
+    margin-left: -4vw;
   }
 
   .intro {

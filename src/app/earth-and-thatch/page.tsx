@@ -20,16 +20,16 @@ export const metadata: Metadata = {
 export default function EarthPage() {
   return (
     <main>
-      <section id="dutse-palace" data-tone="crimson" className={`${layout.stage} ${styles.hero}`}>
+      <section id="gidan-dan-hausa" data-tone="crimson" className={`${layout.stage} ${styles.hero}`}>
         <SiteHeader section="earth-and-thatch" />
         <Display as="h1" className={styles.title}>
           Earth and thatch
         </Display>
-        <Cutout place="dutse-palace" preload className={styles.palace} />
+        <Cutout place="gidan-dan-hausa" preload className={styles.palace} />
         <div className={styles.intro}>
           <p>Palaces, courts and shrines, shaped from the ground they stand on.</p>
-          <p>Emir’s palace, Dutse.</p>
-          <Credit place="dutse-palace" />
+          <p>Gidan Dan Hausa, Kano.</p>
+          <Credit place="gidan-dan-hausa" />
         </div>
       </section>
 
